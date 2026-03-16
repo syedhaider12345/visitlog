@@ -1,0 +1,47 @@
+# VisitLog — BHEL Visitor Management System
+# Git Ignore File
+
+# ── Streamlit secrets (NEVER commit this!) ──
+.streamlit/secrets.toml
+
+# ── Local databases ──
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Environment files ──
+.env
+.env.local
+.env.production
+venv/
+env/
+.venv/
+
+# ── macOS ──
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE files ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Build artifacts ──
+dist/
+build/
+*.egg-info/
+
+# ── Logs ──
+*.log
+
+# ── Uploaded files (local dev only) ──
+uploads/
+temp/
